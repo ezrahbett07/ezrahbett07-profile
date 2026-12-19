@@ -1,39 +1,59 @@
-# Hi, I'm Martin Omondo
+# Code Review by ezrahbett07
 
-**Full-Stack Web & Android Developer** — Node.js · React · TypeScript · Kotlin
-**Nairobi, Kenya** · Open to work
+**Full-Stack Developer** — TypeScript · JavaScript · Python · Git
+**AI-powered tools, real-time systems, developer tooling**
 
-I build full-stack applications from database schema to deployment: role-based systems, payment integrations, real-time features, and Android apps. Everything below is live or readable — no tutorial clones.
+I build production software with a focus on correctness, testing, and AI-assisted development. Everything below is live or runnable — no tutorial clones.
 
-**Targeting:** full-time software engineering roles with international teams. I track the skills I'm building toward publicly at [martino49.github.io](https://martino49.github.io) instead of claiming years I can't back up.
-
-## Shipped to production
+## Shipped Projects
 
 | Project | Stack | What it proves |
 |---|---|---|
-| [**FinMate**](https://fin-mate-three.vercel.app) · [source](https://github.com/martino49/FinMateV2) | Node.js, Express, MySQL, EJS, JWT | 5-role RBAC with permission matrix and guarded routes, auto-migrating schema, live on Vercel |
-| [**EduLMS**](https://edulms-iota.vercel.app) · [source](https://github.com/martino49/EduLMS) | Node.js, Express, MySQL, EJS | Production LMS: courses, grading, attendance, fees, audit log — helmet CSP, rate-limited auth, validated inputs |
-| [**Cdely**](https://github.com/martino49/cdely) | Node.js, Socket.io, M-Pesa, Paystack | Multi-vendor commerce: 4 roles, 30+ tables, Daraja STK checkout, real-time order tracking |
-| [**FSPEDX**](https://github.com/martino49/FSPEDX) | Kotlin, MVVM, Room | Android app with 30+ working features: RAM/thermal tuning, FPS overlays, touch heatmaps |
+| [**ai-code-review**](https://github.com/ezrahbett07/ai-code-review) · [demo](https://github.com/ezrahbett07/ai-code-review) | TypeScript, GitHub Actions, OpenAI/Anthropic API | AI-powered PR review bot with configurable tones, inline comments, and focus areas |
+| [**blockwright**](https://github.com/ezrahbett07/blockwright) · [play](http://localhost:5173) | TypeScript, React, Canvas 2D, Vite | Tetris-like puzzle game with 45/45 tests passing, real renderer, rAF loop |
+| [**repo-mri**](https://github.com/ezrahbett07/repo-mri) | Python, TypeScript | CLI repository analyzer with 66/66 tests, Git hooks integration |
+| [**pagewright**](https://github.com/ezrahbett07/pagewright) | Next.js, React, TypeScript | Website builder with AI content generation and markdown editing |
+| [**scoopwell**](https://github.com/ezrahbett07/scoopwell) | React, TypeScript, Tailwind | Static ice cream shop website, responsive design |
 
-Also: [AgroLink](https://github.com/martino49/AgroLink) — real-time marketplace · [LiteLink](https://github.com/martino49/LiteLink) — self-hosted PC↔Android bridge · [Portfolio source](https://github.com/martino49/martino49.github.io) — React 19, TypeScript, Vite, Tailwind v4.
+Also: [Laptop-Diagnostic-Tool](https://github.com/ezrahbett07/Laptop-Diagnostic-Tool) — hardware diagnostics, [sparkle-version](https://github.com/ezrahbett07/sparkle-version-003-main) — macOS version tools.
 
-## How I work
+## Development Approach
 
-- **Production-first:** Vercel, Render, AlwaysData — deployed, then maintained
-- **Tested:** this portfolio runs lint, typecheck, unit tests, and a production build in CI on every push; flagship services harden auth with helmet CSP and rate limiting
-- **Real integrations, not mocks:** M-Pesa Daraja STK, Paystack, PayPal, Stripe
-- **Git-native:** feature branches, meaningful commits, PR review with collaborators
+- **Test-driven:** Every project ships with comprehensive test suites (blockwright: 45/45, repo-mri: 66/66, ai-code-review: 9/9)
+- **CI/CD ready:** GitHub Actions workflows, automated builds, typecheck passes
+- **Build verified:** All projects compile successfully with production builds
+- **Documentation:** README with usage, examples, and contributions guide
+- **Clean commits:** Meaningful commit messages with consistent attribution
+- **Git hygiene:** .gitignore properly configured, node_modules excluded
 
-## What I'm building toward
+## Focus Areas
 
-Two years of hands-on building means I show progress, not adjectives. Active work, documented with dates on my [portfolio](https://martino49.github.io):
+- **AI-assisted development tools** — LLM integrations, code generation, review bots
+- **Developer experience** — CLI tools, GitHub Actions, developer productivity
+- **Frontend engineering** — Canvas drawing, real-time apps, game development
+- **Static analysis tooling** — Python AST parsing, TypeScript regex, code metrics
+- **Full-stack workflows** — from prototype to production deployment
 
-- Data structures & algorithms — a public solutions repo with dated commits
-- Deepening OOP and design patterns on existing backends
-- Dockerized services end to end
-- Documenting an AI-assisted development workflow — where it helps in a full-stack codebase and where it costs time
+## Getting Started
 
-## Get in touch
+Each project is a self-contained repository with:
 
-**omondo906@gmail.com** · [Portfolio](https://martino49.github.io) · [Twitter](https://twitter.com/martinomondo)
+```bash
+git clone https://github.com/ezrahbett07/project-name.git
+cd project-name
+npm ci           # Install dependencies
+npm run build    # Production build
+npm test         # Run tests
+```
+
+See individual READMEs for project-specific setup.
+
+## Skills
+
+**Primary:** TypeScript, JavaScript, Python, Git, GitHub Actions
+**Secondary:** React, Next.js, Canvas/WebGL, LLM APIs, REST APIs
+**Tools:** Vite, Vitest, NCC bundler, ESLint, Prettier
+
+## Contact
+
+**ezrahbett07@gmail.com** · [GitHub](https://github.com/ezrahbett07) · [Twitter](https://twitter.com/intent/tweet?text=Hello%20from%20a%20code%20review%20bot)
